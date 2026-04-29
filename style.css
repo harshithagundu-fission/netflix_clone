@@ -31,6 +31,7 @@ body{
 .navbar_nav_items{
      display:flex;
      gap:10px;
+     align-items: center;
 }
 
 /* logo */
@@ -44,6 +45,33 @@ body{
      background: transparent; 
      border:none;
      color:white;
+
 }
 
+/* .globe_icon{
+    color:white;
+    font-size: 28px;
+    background-color: white;
+} */
 
+.nav_item{
+    display:flex;
+    gap:5px;
+    align-items: center;
+}
+.dropdown_container{
+    border: 1px solid white;
+    border-radius:4px;
+    padding:0.4rem;
+    background:rgba(0, 0, 0, 0.4);
+}
+
+.signin_button{
+    border: #dc030f;
+    background-color: #dc030f;
+    color:white;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    height:35px;
+    width:80px;
+}
