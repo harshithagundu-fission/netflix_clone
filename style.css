@@ -199,13 +199,13 @@ body{
     font-size:1.6rem;
     line-height:2rem;
 }
-.card-2{
+/* .card-2{
     position:relative;
     display:inline-grid;
     grid-template-columns: 40% 50%;
     align-items: center;
     padding: 25px 45px 50px;
-}
+} */
 /* .description-2{
    padding-left:80%
 } */
@@ -219,4 +219,11 @@ body{
 }
 .description-3{
     padding-left:20px;
+}
+.card-2{
+        position: relative;
+    display: grid;
+    grid-template-columns: 50% 40%;
+    align-items: center;
+    padding: 25px 45px 50px;
 }
